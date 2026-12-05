@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Report an issue | MohallaFix</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><div class="container navbar">
+  <a class="brand" href="index.html"><span class="brand-mark">M</span> MohallaFix</a>
+  <nav class="nav-links"><a href="index.html">Home</a><a class="active" href="report.html">Report an issue</a><a href="explore.html">Explore issues</a><a href="dashboard.html">Dashboard</a></nav>
+  <a class="nav-cta" href="explore.html">View reports →</a>
+</div></header>
+<main class="container">
+  <section class="page-hero"><div class="eyebrow">Help improve your neighbourhood</div><h1>Report a local issue</h1><p>Share a few details about the problem. Clear information helps people understand what needs attention.</p></section>
+  <section class="content-grid">
+    <div class="form-card">
+      <h2>Issue details</h2><p class="form-intro">Fields marked with * are shown as required in this prototype.</p>
+      <form action="#" method="get">
+        <div class="field"><label for="title">Issue title *</label><input id="title" type="text" placeholder="e.g. Streetlight not working" required></div>
+        <div class="form-row">
+          <div class="field"><label for="category">Issue category *</label><select id="category" required><option value="">Select a category</option><option>Road damage</option><option>Garbage / sanitation</option><option>Drainage / waterlogging</option><option>Streetlight</option><option>Water leakage</option><option>Other</option></select></div>
+          <div class="field"><label for="area">Locality / area *</label><input id="area" type="text" placeholder="e.g. Shanti Nagar" required></div>
+        </div>
+        <div class="field"><label for="landmark">Nearby landmark</label><input id="landmark" type="text" placeholder="e.g. Near community park"></div>
+        <div class="field"><label for="description">Describe the issue *</label><textarea id="description" placeholder="What happened? Since when has it been a problem?" required></textarea><div class="hint">Tip: Keep the description clear and avoid sharing private personal information.</div></div>
+        <div class="field"><label for="photo">Add a photo (optional)</label><div class="upload-box"><input id="photo" type="file" accept="image/*"><div class="hint">Photo selection is shown for demonstration; this prototype does not upload files.</div></div></div>
+        <button class="btn" type="button">Submit demo report <span>→</span></button>
+        <div class="hint">Demo form only: no data is submitted or saved. A working version would need JavaScript and a backend.</div>
+      </form>
+    </div>
+    <aside>
+      <div class="side-card"><h3>Before you report</h3><ul><li>Choose the closest issue category.</li><li>Mention a recognisable public landmark.</li><li>Describe the issue in simple words.</li><li>Do not include sensitive personal details.</li></ul></div>
+      <div class="side-card" style="margin-top:16px;background:#fff;"><h3>What happens next?</h3><p>In a future working version, an admin could review the report, identify the responsible authority and update its status.</p><p><strong>Current prototype:</strong> this page demonstrates the reporting interface only.</p></div>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-row"><div><div class="footer-brand">MohallaFix</div><div class="footer-note">Local issues deserve clear attention.</div></div><div class="footer-links"><a href="index.html">Home</a><a href="explore.html">Explore issues</a></div></div><div class="small-print">Academic frontend prototype · No live complaint submission</div></div></footer>
+</body></html>
